@@ -36,7 +36,7 @@ import (
 	traceTel "go.opentelemetry.io/otel/sdk/trace"
 	semconv "go.opentelemetry.io/otel/semconv/v1.4.0"
 
-	badger "github.com/luxfi/zapdb"
+	badger "lux.network/zapdb"
 	"github.com/dgraph-io/ristretto/v2/z"
 )
 

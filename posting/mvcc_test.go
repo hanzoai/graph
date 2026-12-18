@@ -17,7 +17,7 @@ import (
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
 
-	badger "github.com/luxfi/zapdb"
+	badger "lux.network/zapdb"
 	"github.com/hanzoai/graph/protos/pb"
 	"github.com/hanzoai/graph/schema"
 	"github.com/hanzoai/graph/x"

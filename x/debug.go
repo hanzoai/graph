@@ -16,8 +16,8 @@ import (
 	"github.com/golang/glog"
 	"google.golang.org/protobuf/proto"
 
-	badger "github.com/luxfi/zapdb"
-	bpb "github.com/luxfi/zapdb/pb"
+	badger "lux.network/zapdb"
+	bpb "lux.network/zapdb/pb"
 	"github.com/hanzoai/graph/protos/pb"
 )
 

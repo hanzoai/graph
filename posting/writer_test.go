@@ -13,9 +13,9 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	badger "github.com/luxfi/zapdb"
-	"github.com/luxfi/zapdb/options"
-	bpb "github.com/luxfi/zapdb/pb"
+	badger "lux.network/zapdb"
+	"lux.network/zapdb/options"
+	bpb "lux.network/zapdb/pb"
 )
 
 var val = make([]byte, 128)

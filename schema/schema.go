@@ -18,8 +18,8 @@ import (
 	"golang.org/x/net/trace"
 	"google.golang.org/protobuf/proto"
 
-	badger "github.com/luxfi/zapdb"
-	badgerpb "github.com/luxfi/zapdb/pb"
+	badger "lux.network/zapdb"
+	badgerpb "lux.network/zapdb/pb"
 	"github.com/hanzoai/graph/protos/pb"
 	"github.com/hanzoai/graph/tok"
 	"github.com/hanzoai/graph/tok/hnsw"

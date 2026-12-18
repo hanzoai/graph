@@ -11,8 +11,8 @@ import (
 
 	"github.com/golang/glog"
 
-	badger "github.com/luxfi/zapdb"
-	"github.com/luxfi/zapdb/pb"
+	badger "lux.network/zapdb"
+	"lux.network/zapdb/pb"
 )
 
 // TxnWriter is in charge or writing transactions to badger.

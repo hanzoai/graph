@@ -25,9 +25,9 @@ import (
 	"go.opentelemetry.io/otel/trace"
 	"google.golang.org/protobuf/proto"
 
-	badger "github.com/luxfi/zapdb"
-	"github.com/luxfi/zapdb/options"
-	bpb "github.com/luxfi/zapdb/pb"
+	badger "lux.network/zapdb"
+	"lux.network/zapdb/options"
+	bpb "lux.network/zapdb/pb"
 	"github.com/hanzoai/graph/protos/pb"
 	"github.com/hanzoai/graph/schema"
 	"github.com/hanzoai/graph/tok"

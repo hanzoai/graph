@@ -24,7 +24,7 @@ import (
 	"github.com/pkg/errors"
 	"github.com/stretchr/testify/require"
 
-	badger "github.com/luxfi/zapdb"
+	badger "lux.network/zapdb"
 	"github.com/dgraph-io/dgo/v250/protos/api"
 	"github.com/hanzoai/graph/protos/pb"
 )

@@ -14,7 +14,7 @@ import (
 	"github.com/golang-jwt/jwt/v5"
 	"github.com/spf13/viper"
 
-	badger "github.com/luxfi/zapdb"
+	badger "lux.network/zapdb"
 	"github.com/dgraph-io/ristretto/v2/z"
 )
 

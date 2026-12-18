@@ -36,9 +36,9 @@ import (
 	"golang.org/x/term"
 	"google.golang.org/protobuf/proto"
 
-	badger "github.com/luxfi/zapdb"
-	bo "github.com/luxfi/zapdb/options"
-	badgerpb "github.com/luxfi/zapdb/pb"
+	badger "lux.network/zapdb"
+	bo "lux.network/zapdb/options"
+	badgerpb "lux.network/zapdb/pb"
 	"github.com/dgraph-io/dgo/v250"
 	"github.com/dgraph-io/ristretto/v2/z"
 )

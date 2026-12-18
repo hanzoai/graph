@@ -13,7 +13,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	badger "github.com/luxfi/zapdb"
+	badger "lux.network/zapdb"
 	"github.com/golang/glog"
 	ostats "go.opencensus.io/stats"
 

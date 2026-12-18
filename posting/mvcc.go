@@ -21,8 +21,8 @@ import (
 	"go.opencensus.io/tag"
 	"google.golang.org/protobuf/proto"
 
-	badger "github.com/luxfi/zapdb"
-	bpb "github.com/luxfi/zapdb/pb"
+	badger "lux.network/zapdb"
+	bpb "lux.network/zapdb/pb"
 	"github.com/dgraph-io/dgo/v250/protos/api"
 	"github.com/hanzoai/graph/protos/pb"
 	"github.com/hanzoai/graph/x"

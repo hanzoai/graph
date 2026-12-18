@@ -19,8 +19,8 @@ import (
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/proto"
 
-	bpb "github.com/luxfi/zapdb/pb"
-	"github.com/luxfi/zapdb/y"
+	bpb "lux.network/zapdb/pb"
+	"lux.network/zapdb/y"
 	"github.com/hanzoai/graph/algo"
 	"github.com/hanzoai/graph/codec"
 	"github.com/hanzoai/graph/protos/pb"
